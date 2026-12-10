@@ -17,11 +17,11 @@ Within my notebook, I went through the same general process for each: check the 
 ## Data
 
 I used the [MIMIC-III Clinical Database Demo](https://physionet.org/content/mimiciii-demo/) (100 patients), which is open access on PhysioNet. 
-The data isn't in the repo: in order to get it, people need to make an account on PhysioNet and place the files in a `mimic_iii_data/` folder next to the notebook.
+The data isn't in the repo: in order to get it, download it above and place the files in a `mimic_iii_data/` folder next to the notebook.
 
 ## How to run?
 
-```bashf
+```bash
 pip install pandas numpy matplotlib seaborn networkx jupyterlab
 ```
 
@@ -29,7 +29,7 @@ Then open the notebook in JupyterLab and run it top to bottom.
 
 ## Files
 
-* `DataVisualization.ipynb`: all five vizzes
+* `mimic_iii_viz_assignment.ipynb`: all five vizzes
 * `slides.pdf`: the presentation
 
 ## Notes
