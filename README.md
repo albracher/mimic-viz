@@ -30,7 +30,7 @@ Then open the notebook in JupyterLab and run it top to bottom.
 ## Files
 
 * `mimic_iii_viz_assignment.ipynb`: all five vizzes
-* `slides.pdf`: the presentation
+* `slides`: the presentation
 
 ## Notes
 
